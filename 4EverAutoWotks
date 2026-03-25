@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>24/7 Towing Near Me | 4 Ever Auto Works LLC | NY NJ CT</title>
+
+<meta name="description" content="24/7 towing near you in NY, NJ, and CT. Fast roadside assistance, jump starts, tire changes, and emergency towing. Call now (917) 487-1769.">
+
+<meta name="keywords" content="towing near me, 24/7 towing NY, roadside assistance NJ, emergency towing CT, tow truck near me">
+
+<style>
+
+/* SAME STYLE BUT SLIGHTLY IMPROVED */
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+
+body{background:#0f0f0f;color:white;}
+
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:15px 25px;background:black;border-bottom:2px solid red;
+position:sticky;top:0;z-index:1000;
+}
+
+nav h1{color:red;}
+
+.hero{
+height:90vh;display:flex;align-items:center;justify-content:center;
+text-align:center;padding:20px;
+background:url('https://images.unsplash.com/photo-1605559424843-9e4c228cc42f') center/cover no-repeat;
+}
+
+.hero-box{
+background:rgba(0,0,0,0.8);
+padding:30px;border-radius:12px;
+}
+
+.hero h2{font-size:36px;}
+.btn{
+display:inline-block;margin-top:15px;
+background:red;padding:15px 25px;
+color:white;text-decoration:none;border-radius:8px;
+}
+
+/* SERVICES */
+.services{padding:60px 20px;text-align:center;}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+
+.card{
+background:#1a1a1a;padding:25px;border-radius:10px;
+}
+
+/* SEO SECTION */
+.seo{
+padding:50px 20px;
+line-height:1.6;
+max-width:900px;
+margin:auto;
+}
+
+/* FORM */
+form{
+max-width:500px;margin:auto;
+display:flex;flex-direction:column;
+}
+
+input, textarea{
+margin:10px 0;padding:12px;border:none;border-radius:6px;
+}
+
+button{
+background:red;color:white;padding:15px;border:none;
+}
+
+/* FLOAT BUTTON */
+.call-float{
+position:fixed;bottom:20px;right:20px;
+background:red;color:white;
+padding:15px;border-radius:50px;
+text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.grid{grid-template-columns:1fr;}
+.hero h2{font-size:26px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>4 Ever Auto Works LLC</h1>
+<a href="tel:+19174871769" class="btn">Call Now</a>
+</nav>
+
+<section class="hero">
+<div class="hero-box">
+<h2>24/7 Towing Near You</h2>
+<p>Serving New York, New Jersey & Connecticut</p>
+<a href="tel:+19174871769" class="btn">📞 (917) 487-1769</a>
+</div>
+</section>
+
+<section class="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">Light Duty Towing</div>
+<div class="card">Roadside Assistance</div>
+<div class="card">Emergency Towing</div>
+<div class="card">Jump Starts</div>
+<div class="card">Flat Tire Service</div>
+<div class="card">Fuel Delivery</div>
+</div>
+</section>
+
+<section class="seo">
+<h2>24/7 Towing in NY, NJ & CT</h2>
+<p>
+Looking for towing near me? 4 Ever Auto Works LLC provides fast and reliable towing services across New York, New Jersey, and Connecticut. Whether you need emergency roadside assistance, a jump start, tire change, or vehicle transport, our team is ready 24/7.
+</p>
+
+<p>
+We specialize in quick response towing services with affordable pricing. Our professional drivers are equipped to handle all types of roadside situations.
+</p>
+
+<p>
+Call now for immediate towing service in your area.
+</p>
+</section>
+
+<section class="seo">
+<h2>Service Areas</h2>
+<p>
+New York City • Bronx • Brooklyn • Queens • Manhattan • Staten Island • New Jersey • Connecticut
+</p>
+</section>
+
+<section class="seo">
+<h2>Request a Tow</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<textarea placeholder="Location / Situation" required></textarea>
+<button type="submit">Send Request</button>
+</form>
+
+</section>
+
+<footer style="text-align:center;padding:20px;background:black;">
+<p>📞 (917) 487-1769</p>
+<p>© 2026 4 Ever Auto Works LLC</p>
+</footer>
+
+<a href="tel:+19174871769" class="call-float">📞</a>
+
+</body>
+</html>
